@@ -120,6 +120,7 @@ const partiesQuiEstCe = new Map();
 const partiesNombre = new Map();
 const partiesHistoire = new Map();
 const partiesWordle = new Map();
+const partiesPendu = new Map();
 
 /* ========================= COMMANDES ========================= */
 client.on("interactionCreate", async interaction => {
